@@ -23,5 +23,5 @@ good intentions.
    shows the clinic's interpreter or migrant health worker number.
 7. **Nothing leaves the phone.** No analytics, no logging of what was said.
 
-Evidence behind these rules is in docs/2026-10-13-research-dossier.md,
-section 9.
+Evidence behind these rules is in section 9 of the project research dossier,
+kept outside the public repository.

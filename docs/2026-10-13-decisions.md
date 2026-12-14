@@ -11,7 +11,7 @@ Recorded here so nobody has to reconstruct them from chat.
 | 4 | Worked-example domains: antenatal/delivery, medication, triage/symptoms, TB/malaria. |
 | 5 | Content license CC BY-NC-SA 4.0, inherited from myMediCon. Code MIT. |
 | 6 | Seed from the myMediCon text corpus, attributed per record. |
-| 7 | Draft an email to the myMediCon authors (docs/2026-10-13-draft-email-to-mymedicon-authors.md). |
+| 7 | Draft an email to the myMediCon authors (kept outside the public repository). |
 | 8 | No cloud services at runtime. Placeholder audio generated once, on the lead's Mac, by the maintainer. |
 | 9 | GitHub home: the lead's own account `phagehunter`; repository name proposed `saphan`. |
 | 10 | Working name "Saphan" (สะพาน, bridge). Easy to rename: it appears in i18n strings, the manifest, and docs. |
